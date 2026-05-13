@@ -6,10 +6,10 @@ Description: Lightweight Coming Soon / Maintenance plugin.
 Version: 1.1
 Author: Manabendra Jha
 Author URI: https://technotizia.com/
-Donate link: https://monzillamedia.com/donate.html
+Donate Link: https://chai.technotizia.com/
 Text Domain: coming-soon-maintenance
-License: GPL v2 or later
-
+License: GPL-3.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 */
 
 if (!defined('ABSPATH')) {
