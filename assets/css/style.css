@@ -1,0 +1,188 @@
+/*
+|--------------------------------------------------------------------------
+| Reset
+|--------------------------------------------------------------------------
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Body
+|--------------------------------------------------------------------------
+*/
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #f5f5f5;
+    color: #111;
+    min-height: 100vh;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Wrapper
+|--------------------------------------------------------------------------
+*/
+
+.csm-wrapper {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Main Layout
+|--------------------------------------------------------------------------
+*/
+
+.csm-container {
+
+    width: 100%;
+    max-width: 1100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 80px;
+
+    margin: 0 auto;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Left
+|--------------------------------------------------------------------------
+*/
+
+.csm-left {
+    flex: 1;
+    text-align: center;
+}
+
+.csm-left img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Right
+|--------------------------------------------------------------------------
+*/
+
+.csm-right {
+    flex: 1;
+}
+
+.csm-banner {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 30px;
+}
+
+.csm-right h1 {
+
+    font-size: 48px;
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+
+    font-weight: 700;
+}
+
+.csm-right p {
+
+    font-size: 20px;
+    line-height: 1.7;
+
+    color: #555;
+
+    max-width: 600px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Responsive
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 992px) {
+
+    .csm-container {
+
+        flex-direction: column;
+        text-align: center;
+
+        gap: 30px;
+    }
+
+    .csm-right p {
+        margin: auto;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .csm-wrapper {
+        padding: 30px 20px;
+    }
+
+    .csm-right h1 {
+        font-size: 36px;
+    }
+
+    .csm-right p {
+        font-size: 18px;
+    }
+
+    .csm-banner {
+        max-width: 220px;
+    }
+
+    .csm-left img {
+        max-width: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .csm-right h1 {
+        font-size: 28px;
+    }
+
+    .csm-right p {
+        font-size: 16px;
+    }
+
+    .csm-left img {
+        max-width: 220px;
+    }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Hide Rocket On Small Devices
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 768px) {
+
+    .csm-left {
+        display: none;
+    }
+}
